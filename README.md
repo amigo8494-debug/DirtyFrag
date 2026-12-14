@@ -1,4 +1,4 @@
-<div align="center"><img src="tools/icon-source.png" alt="DirtyFrag grenade logo" width="116" /><h1>DirtyFrag</h1> <p><strong>Root without unlocking. Gone after reboot.</strong></p><p>
+1<div align="center"><img src="tools/icon-source.png" alt="DirtyFrag grenade logo" width="116" /><h1>DirtyFrag</h1> <p><strong>Root without unlocking. Gone after reboot.</strong></p><p>
   An ephemeral Android root utility powered by <strong>CVE-2026-43284</strong>.<br />
   Built for Samsung devices, with a <strong>One UI-inspired interface</strong>, KernelSU integration,<br />
   and no custom kernel or unlocked bootloader required on vulnerable devices.
